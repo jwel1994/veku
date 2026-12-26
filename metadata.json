@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne",
+  "description": "A responsive dark-theme editorial showcase featuring a featured hero banner, popular category grid, configurable Log In and Sign Up links, initial loading animation, and fixed bottom navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
